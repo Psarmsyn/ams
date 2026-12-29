@@ -36,6 +36,7 @@ export default function Footer() {
             <h4>Company</h4>
             <ul>
               <li><Link href="/services/">Services</Link></li>
+              <li><Link href="/inside-the-machine/">Inside the machine · 3D</Link></li>
               <li><Link href="/partners/">Partners &amp; clients</Link></li>
               <li><Link href="/about/">About AMS Africa</Link></li>
               <li><Link href="/team/">Our team</Link></li>

@@ -5,10 +5,9 @@
 // arrow keys; no autoplay and no movement with reduced motion.
 import { Fragment, useCallback, useEffect, useRef, useState } from "react";
 import { getGsap, prefersReducedMotion } from "@/lib/motion";
-import { IMG, OEM } from "@/lib/content";
+import { OEM } from "@/lib/content";
 import { Btn } from "../ui";
 import { PLAY_EVENT } from "../YouTubeFacade";
-import Machine3D from "../Machine3D";
 
 const SECONDS = 7;
 const HEX_SMALL = "polygon(50% 38%, 56% 41.5%, 56% 58.5%, 50% 62%, 44% 58.5%, 44% 41.5%)";
@@ -31,7 +30,7 @@ const SLIDES: Slide[] = [
     lead: "Take a flow wrapper apart in 3D: see a bare bar become a sealed pack, and how our engineers keep each station running.",
     media: { kind: "three", credit: "Illustrative 3D model" },
     actions: [
-      { label: "Explore in 3D", href: "#inside-the-machine", variant: "light" },
+      { label: "Explore in 3D", href: "/inside-the-machine/", variant: "light" },
       { label: "Food packaging lines", href: "/solutions/food-packaging/", variant: "ghost" },
     ],
   },
@@ -59,32 +58,6 @@ const SLIDES: Slide[] = [
     actions: [
       { label: "Our services", href: "/services/", variant: "light" },
       { label: "Order spare parts", href: "/contact/?topic=parts", variant: "ghost" },
-    ],
-  },
-  {
-    id: "syntegon",
-    tab: "Official Syntegon partner",
-    eyebrow: "Official Syntegon partner in West & Central Africa",
-    lines: ["German engineering.", "African uptime."],
-    accent: "uptime.",
-    lead: "The heritage of Bosch packaging technology, with an engineer down the road instead of a flight away.",
-    media: { kind: "img", src: IMG.ampoule.src, srcSet: `${IMG.ampoule.mobile} 900w, ${IMG.ampoule.src} 2000w`, alt: IMG.ampoule.alt, position: "60% 50%" },
-    actions: [
-      { label: "Meet our partners", href: "/partners/", variant: "light" },
-      { label: "Original spare parts", href: "/services/#after-sales", variant: "ghost" },
-    ],
-  },
-  {
-    id: "md",
-    tab: "Message from our MD",
-    eyebrow: "A word from our Managing Director",
-    lines: ["Hear it from", "our MD."],
-    accent: "MD.",
-    lead: "Shakirat Oyedepo, Managing Director of AMS Africa, on the company and the manufacturers it serves.",
-    media: { kind: "img", src: "/media/md-message-poster.webp", alt: "Shakirat Oyedepo, Managing Director of AMS Africa, in the Lagos office", position: "72% 40%" },
-    actions: [
-      { label: "Watch the message", play: "md-message", variant: "light" },
-      { label: "About AMS Africa", href: "/about/", variant: "ghost" },
     ],
   },
 ];
@@ -244,7 +217,15 @@ export default function Hero() {
           >
             <div className="hs-media">
               {s.media.kind === "three" ? (
-                <Machine3D mode="backdrop" active={i === idx} />
+                // A still of the 3D model: the live model is on /inside-the-machine/, so the landing page loads no 3D.
+                <img
+                  src="/media/machine3d-still-2000.webp"
+                  srcSet="/media/machine3d-still-900.webp 900w, /media/machine3d-still-2000.webp 2000w"
+                  sizes="100vw"
+                  alt="Illustrative 3D model of a horizontal flow wrapper"
+                  fetchPriority={i === 0 ? "high" : undefined}
+                  loading={i === 0 ? "eager" : "lazy"}
+                />
               ) : s.media.kind === "video" ? (
                 <video
                   ref={(v) => {

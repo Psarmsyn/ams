@@ -1,13 +1,11 @@
 import Link from "next/link";
 import Hero from "@/components/home/Hero";
 import SolutionIndex from "@/components/home/SolutionIndex";
-import Journey3D from "@/components/Journey3D";
+import Lifecycle from "@/components/Lifecycle";
 import CtaBand from "@/components/CtaBand";
 import { ClientMarquee, PartnerMarquee } from "@/components/Logos";
 import { Btn, Split, Photo, Arrow, HexMark } from "@/components/ui";
-import { IMG, OEM } from "@/lib/content";
-import VideoLoop from "@/components/VideoLoop";
-import Machine3D from "@/components/Machine3D";
+import { IMG, OEM, JOURNEY } from "@/lib/content";
 import YouTubeFacade from "@/components/YouTubeFacade";
 import { TEAM, portrait } from "@/lib/team";
 import { SITE } from "@/lib/site";
@@ -205,7 +203,20 @@ export default function Home() {
         </div>
       </section>
 
-      <Journey3D />
+      <Lifecycle
+        id="how-we-work"
+        eyebrow="How we work"
+        title="From first call to full production."
+        lead="One partner for the whole journey: we advise on the right machine, bring it to your floor, get it producing and stay for its working life."
+        steps={JOURNEY.map(({ label, ...s }) => ({ ...s, phase: label }))}
+        end={{
+          eyebrow: "Interactive 3D",
+          title: "Watch the whole journey in 3D.",
+          text: "Follow a machine from the OEM's factory to your floor and through aftersales, one step at a time.",
+          href: "/how-we-work/",
+          label: "Explore in 3D",
+        }}
+      />
 
       {/* Syntegon spotlight */}
       <section className="section">
@@ -235,35 +246,29 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Interactive 3D machine */}
-      <section className="section m3d-section" id="inside-the-machine">
-        <div className="wrap">
-          <div className="sec-head">
-            <div>
-              <p className="eyebrow">Inside the machine · Interactive 3D</p>
-              <Split text="See a flow wrapper work, station by station." className="h-l" />
-            </div>
-            <p className="muted body-l" data-reveal style={{ maxWidth: "44ch" }}>
-              Seven stations turn a bare bar into a sealed pack. Turn the machine, pick a station, and see what it does and how our
-              engineers keep it running.
+      {/* Interactive 3D machine: a still and a link here; the 3D model loads on its own page */}
+      <section className="section" id="inside-the-machine">
+        <div className="wrap m3d-teaser">
+          <Link href="/inside-the-machine/" className="m3d-teaser-media" aria-label="Open the interactive 3D flow wrapper">
+            <img
+              src="/media/machine3d-still-2000.webp"
+              srcSet="/media/machine3d-still-900.webp 900w, /media/machine3d-still-2000.webp 2000w"
+              sizes="(max-width: 860px) 100vw, 60vw"
+              alt="Illustrative 3D model of a horizontal flow wrapper"
+              loading="lazy"
+              decoding="async"
+            />
+            <span className="m3d-teaser-badge mono">Interactive 3D</span>
+          </Link>
+          <div>
+            <p className="eyebrow">Inside the machine</p>
+            <Split text="See a flow wrapper work, station by station." className="h-l" />
+            <p className="muted body-l" data-reveal style={{ marginTop: 20, maxWidth: "40ch" }}>
+              Turn the machine, pick a station, and see how our engineers keep it running. Then watch the real Syntegon HFX.
             </p>
-          </div>
-          <Machine3D />
-          <p className="m3d-caption mono">
-            Illustrative 3D model of a horizontal flow wrapper, the type of Syntegon packaging machine AMS Africa installs and services.
-            Simplified for clarity; not a specific Syntegon model.
-          </p>
-        </div>
-      </section>
-
-      {/* Machines in motion */}
-      <section className="motion-band dark" aria-label="Syntegon HFX flow wrapper in motion">
-        <VideoLoop src="/media/syntegon-hfx-loop.mp4" poster={OEM.hfxPoster.src} label="Syntegon HFX horizontal flow wrapper running a paper multipack" credit="Syntegon" />
-        <div className="wrap motion-copy">
-          <p className="eyebrow" style={{ color: "rgba(255,255,255,.75)" }}>The real thing · Syntegon HFX flow wrapper</p>
-          <Split text="Machines that move at the speed of your market." className="h-xl" />
-          <div style={{ marginTop: 32 }} data-reveal>
-            <Btn href="/solutions/food-packaging/" variant="light">Food packaging lines</Btn>
+            <div style={{ marginTop: 28 }} data-reveal>
+              <Btn href="/inside-the-machine/">Explore in 3D</Btn>
+            </div>
           </div>
         </div>
       </section>

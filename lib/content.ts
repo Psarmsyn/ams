@@ -382,6 +382,55 @@ export const FEATURED_PARTNERS = PARTNERS.filter((p) => p.text);
 export const NETWORK_PARTNERS = PARTNERS.filter((p) => !p.text);
 
 // AMS Africa's own Equipment Lifecycle diagram (amsa.com.ng/our-services).
+/** AMS Africa's way of working, from first contact to aftersales: the home slider and the 3D page share it. */
+export const JOURNEY = [
+  {
+    n: "01",
+    image: IMG.pharmaTeam,
+    items: ["Your product","Target output","Floor space","Budget"],
+    label: "Reach out",
+    title: "Tell us what you want to produce.",
+    text: "Call, email or use our enquiry form. Our engineers start with your product, target output, floor space and budget.",
+    cta: { href: "/contact/", label: "Start an enquiry" },
+  },
+  {
+    n: "02",
+    image: OEM.syntiso,
+    items: ["OEM shortlist","Line layout","Clear quotation"],
+    label: "Expert advice",
+    title: "We match you with the right machine.",
+    text: "From our OEM partners' portfolios, Syntegon, Rommelag, Yamato and more, we recommend the machine and line set-up that fits your product, with a clear quotation.",
+    cta: { href: "/partners/", label: "Our OEM partners" },
+  },
+  {
+    n: "03",
+    image: IMG.port,
+    items: ["Shipping","Customs clearance","Site delivery"],
+    label: "Delivery",
+    title: "We bring it down to you.",
+    text: "We manage the journey from the OEM's factory in Europe or Asia to your floor: shipping, customs clearance and site delivery, with one partner accountable.",
+    cta: { href: "/services/#logistics", label: "Logistics & supply" },
+  },
+  {
+    n: "04",
+    image: IMG.fieldParts,
+    items: ["Installation","Commissioning","Operator training","Embedded engineer"],
+    label: "Installation & start-up",
+    title: "Our engineers get you producing.",
+    text: "Installation, commissioning and acceptance on your floor, with operator training and an engineer alongside your team until the line holds its output.",
+    cta: { href: "/services/#field-service", label: "Field service" },
+  },
+  {
+    n: "05",
+    image: IMG.engineer,
+    items: ["Original spare parts","Preventive maintenance","Field service","Upgrades"],
+    label: "Aftersales",
+    title: "We stay for the life of the machine.",
+    text: "Original spare parts, preventive maintenance and field service when you need it, plus upgrades as your production grows.",
+    cta: { href: "/services/#after-sales", label: "Aftersales support" },
+  },
+];
+
 export const LIFECYCLE = [
   {
     n: "01",

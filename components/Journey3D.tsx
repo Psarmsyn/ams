@@ -4,45 +4,10 @@ import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { getGsap, isFinePointer, lenisRef, prefersReducedMotion } from "@/lib/motion";
 import { Arrow } from "./ui";
+import { JOURNEY } from "@/lib/content";
 
 /** AMS Africa's way of working, from first contact to aftersales. */
-export const JOURNEY = [
-  {
-    n: "01",
-    label: "Reach out",
-    title: "Tell us what you want to produce.",
-    text: "Call, email or use our enquiry form. Our engineers start with your product, target output, floor space and budget.",
-    cta: { href: "/contact/", label: "Start an enquiry" },
-  },
-  {
-    n: "02",
-    label: "Expert advice",
-    title: "We match you with the right machine.",
-    text: "From our OEM partners' portfolios, Syntegon, Rommelag, Yamato and more, we recommend the machine and line set-up that fits your product, with a clear quotation.",
-    cta: { href: "/partners/", label: "Our OEM partners" },
-  },
-  {
-    n: "03",
-    label: "Delivery",
-    title: "We bring it down to you.",
-    text: "We manage the journey from the OEM's factory in Europe or Asia to your floor: shipping, customs clearance and site delivery, with one partner accountable.",
-    cta: { href: "/services/#logistics", label: "Logistics & supply" },
-  },
-  {
-    n: "04",
-    label: "Installation & start-up",
-    title: "Our engineers get you producing.",
-    text: "Installation, commissioning and acceptance on your floor, with operator training and an engineer alongside your team until the line holds its output.",
-    cta: { href: "/services/#field-service", label: "Field service" },
-  },
-  {
-    n: "05",
-    label: "Aftersales",
-    title: "We stay for the life of the machine.",
-    text: "Original spare parts, preventive maintenance and field service when you need it, plus upgrades as your production grows.",
-    cta: { href: "/services/#after-sales", label: "Aftersales support" },
-  },
-];
+
 
 /** Progress runs 0 → SPAN: one unit per step, with a short dwell on the last one. */
 const SPAN = 4.6;
