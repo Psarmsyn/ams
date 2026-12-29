@@ -10,3 +10,7 @@ amsa-upload.zip
 docs/
 .env*
 .vercel
+
+# AI assistant key files (never commit)
+public/api/config.php
+amsa-config.php

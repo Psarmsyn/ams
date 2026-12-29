@@ -1,0 +1,4 @@
+# Keep the assistant's instructions and any local key file private.
+<FilesMatch "^(config\.php|config\.sample\.php|assistant-prompt\.txt)$">
+  Require all denied
+</FilesMatch>

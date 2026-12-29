@@ -29,6 +29,9 @@ export const SITE = {
     { label: "+234 703 415 9406", href: "tel:+2347034159406" },
     { label: "+234 811 390 0567", href: "tel:+2348113900567" },
   ],
+  // WhatsApp line for the chat assistant's hand-off (digits only, country code first).
+  // Placeholder: the first office number. Confirm which number has WhatsApp before launch.
+  whatsapp: "2348090490918",
   // The old site lists both addresses. Confirm which inbox is monitored before launch.
   email: "info@amsafrica.com.ng",
   emailAlt: "info.amsafrica@gmail.com",

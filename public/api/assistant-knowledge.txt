@@ -1,0 +1,78 @@
+# AMS Africa: facts for the website assistant (generated 2026-12-29; do not edit by hand)
+
+## Company
+- All Manufacturing Solution Africa Ltd ("AMS Africa"), Lagos, Nigeria. AMS Africa represents Syntegon and twenty global OEMs in West and Central Africa: processing and packaging lines for pharmaceutical and food manufacturers, installed, commissioned and serviced by local engineers.
+- Registered in 2019; the team has served West African food and pharma plants since 2014.
+- Mission: To provide quality and affordable, tailor-made solutions for manufacturing industries. Vision: To be a globally dependable partner for manufacturing industries. Values: Excellence, Innovation, Integrity, Quality, Mutual respect.
+- 2014: The team forms inside Bosch Packaging Technology's West Africa operation, serving food and pharma plants.
+- 2019: Bosch sells its packaging business, which becomes Syntegon. All Manufacturing Solution Africa Ltd is registered in Lagos to represent it.
+- 2020: Bosch Packaging Technology is renamed Syntegon worldwide; AMS Africa continues as its regional partner.
+- Since: Hansella, Schenck Process, Statec Binder, Unipack, Carugil and more OEMs appoint AMS Africa as their representative.
+- Today: 20+ OEM partners, 50+ enterprise clients and 15+ markets across West and Central Africa.
+
+## Contact
+- Address: Plot 4, Oyetubo Street, Ikeja, Lagos, Nigeria.
+- Phone: +234 809 049 0918, +234 703 415 9406, +234 811 390 0567. Email: info@amsafrica.com.ng.
+- Office hours: Mon – Fri 09:00 – 18:00; Saturday 09:00 – 16:00; Sunday Closed (Lagos time).
+- Enquiry form: /contact/ (topics: a new line or machine, service, spare parts). Quote requests go through the form or WhatsApp.
+
+## How AMS Africa works with a customer
+01. Reach out: Call, email or use our enquiry form. Our engineers start with your product, target output, floor space and budget.
+02. Expert advice: From our OEM partners' portfolios, Syntegon, Rommelag, Yamato and more, we recommend the machine and line set-up that fits your product, with a clear quotation.
+03. Delivery: We manage the journey from the OEM's factory in Europe or Asia to your floor: shipping, customs clearance and site delivery, with one partner accountable.
+04. Installation & start-up: Installation, commissioning and acceptance on your floor, with operator training and an engineer alongside your team until the line holds its output.
+05. Aftersales: Original spare parts, preventive maintenance and field service when you need it, plus upgrades as your production grows.
+
+## Solutions (each has a page)
+- Sterile liquids & fill-finish (/solutions/pharma-liquids/): Vials, ampoules, cartridges and blow-fill-seal, from formulation to inspection. Aseptic filling leaves no room for improvisation. We bring German fill-finish technology to West African injectables, infusions and eye-drop plants, and keep it validated after start-up.
+  Technology: Vial, ampoule & cartridge filling; Blow-fill-seal; Isolators & barrier systems; Freeze drying; Visual inspection; Pure media & sterilisation. Partners: Syntegon, Rommelag.
+- Oral solid dosage (/solutions/pharma-solids/): Granulation, compression, coating and capsule filling for tablets and capsules. Nigeria's generic-medicine makers run some of the hardest-working tablet halls on the continent. We equip them from wet granulation to the checkweigher, with machines built for long shifts and quick changeovers.
+  Technology: High-shear mixing & granulation; Fluid bed systems; Tablet compression; Tablet coating; Capsule filling; Checkweighing. Partners: Syntegon, IRM Group · Karnavati RIMEK, Chamunda Pharma Machinery.
+- Pharma packaging & labelling (/solutions/pharma-packaging/): Blister, cartoning, labelling and track-and-trace for finished medicines. The last metres of a pharma line decide whether a batch ships. Blister, carton and label have to be right, readable and traceable, at line speed.
+  Technology: Blister packaging; Cartoning; Labelling; Serialisation & coding; Stick-pack & sachet. Partners: Syntegon, Novexx Solutions.
+- Food & confectionery processing (/solutions/food-processing/): Candy, bakery, biscuit, cereal and extrusion lines for FMCG producers. From cooking sugar mass to forming a cereal flake, processing is where taste and texture are made. Our partners have built these lines for the world's best-known confectionery brands.
+  Technology: Confectionery processing; Bakery processing; Biscuit processing; Cereal processing; Extrusion & bulk handling. Partners: Hansella, Syntegon, Coperion & Schenck Process.
+- Food & non-food packaging (/solutions/food-packaging/): Flow wrapping, form-fill-seal, weighing, cartoning and case packing. Biscuits, noodles, seasoning cubes, detergent, sugar: whatever leaves the plant, it leaves in a pack. We match the right primary and secondary packaging to the product and the speed.
+  Technology: Horizontal flow wrapping; Vertical form-fill-seal; Multihead weighing; Cartoning & case packing; Robotic pick-and-place; Aseptic cup filling. Partners: Syntegon, Yamato Scale, Akyürek Technology.
+- End of line & distribution (/solutions/end-of-line/): Bagging, palletising, conveying and stretch hooding for finished goods. Flour, sugar, salt, fertiliser and resin move in tonnes. Automating the bag and the pallet removes the bottleneck at the end of the line and the strain on the people who used to lift it.
+  Technology: Bagging; Palletising; Stretch hooding & wrapping; Conveying & production flow; Filling & capping. Partners: Statec Binder, FlexLink.
+- Plant utilities (/solutions/utilities/): Industrial steam boilers and pumping systems that keep a factory running. No steam, no production. Utilities are the quiet half of every plant, and the first thing auditors and insurers look at. We supply and service the boilers and pumps behind processing lines.
+  Technology: Steam boilers; Hot-water boilers; Waste-heat recovery; Pumps & pressure boosting. Partners: Bosch Industrial, Wilo.
+
+## Services (page /services/)
+- Field service operations (/services/#field-service): Field service, available locally: factory-trained engineers based in Lagos, original parts within reach and a modular preventive maintenance agreement built around your production plan. Planned service intervals and trained operators mean fewer stoppages and longer machine life. Includes: Assembly, installation & commissioning, Maintenance & repairs, Modernisation & retrofitting, Embedded operational resources, Engineer & operator training, Project planning support, Factory & site acceptance tests (FAT/SAT), End-of-life equipment management.
+- After sales & spare parts (/services/#after-sales): Our after-sales desk serves customers across West and Central Africa. We identify the right original part from your machine's own documentation, handle procurement and help resolve technical issues, so the right part arrives the first time and the line is back up fast. Includes: Original spare parts, Preventive maintenance kits, Format & change parts, Spare-parts identification, Service agreements.
+- Logistics & supply chain (/services/#logistics): Processing and packaging equipment only earns money once it is running. We manage the whole journey from the OEM's factory in Europe or Asia to your floor in West or Central Africa, so procurement deals with one partner instead of five. Includes: Supply chain management, Customs clearance expertise, Warehousing, Regional distribution, After-sales support, Machine relocation.
+- Modernisation & retrofitting (/services/#modernisation): Upgrades for older machines: new controls, safety, formats and modernisation kits, so installed equipment keeps pace with new products and regulations. Includes: Control upgrades, Modernisation kits, New formats, Second-hand & relocated machines.
+- Operator & maintenance training (/services/#training): Hands-on training for operators and technicians at commissioning and throughout the machine's life, so your own team can run and maintain the line with confidence. Includes: Operator training, Maintenance training, Training programmes, Changeover practice.
+- Equipment lifecycle support: Commissioning (start right), Ramp-up (reach rated speed), Operation (keep it running), Modernisation (make it better), Phase-out (give it a second life).
+
+## OEM partners (AMS Africa is a licensed partner of each; overview /partners/)
+- Syntegon (Germany): Pharma & food processing and packaging. Formerly Bosch Packaging Technology, Syntegon is a global lifecycle partner to pharmaceutical and food manufacturers, with about 76,000 installed systems served worldwide. AMS Africa was founded in 2019 to represent Syntegon in West and Central Africa. Lines: Liquid fill-finish, Oral solid dosage, Isolators, Visual inspection, Flow wrapping, VFFS, Cartoning, Original spare parts. Profile: /partners/syntegon/.
+- Rommelag (Germany & Switzerland): Blow-fill-seal aseptic packaging. The inventors of blow-fill-seal. Rommelag's bottelpack machines form, fill and seal plastic containers in one sterile process for liquid and semi-solid pharmaceuticals. Lines: bottelpack BFS machines, Containment systems, Qualification & validation. Profile: /partners/rommelag/.
+- Hansella (Germany): Confectionery processing. Confectionery machinery from Viersen since 1921: candy kitchens, forming lines and complete plants for hard and soft candy, chewing gum and bars. Part of Bosch from 1966, Hansella has been a member of the Rotzinger Group since 2021. Lines: Candy kitchens, Uniplast forming lines, Bar & gum lines, Turnkey candy plants, Filling & capping. Profile: /partners/hansella/.
+- Coperion & Schenck Process (Germany): Extrusion, feeding & bulk materials handling. World market and technology leader in compounding and extrusion, feeding and weighing, and bulk material handling, with brands including K-Tron. More than 20,000 feeders and pneumatic conveying systems are installed worldwide. Lines: Extrusion, Feeders, Pneumatic conveying, Weighing. Profile: /partners/coperion/.
+- Statec Binder (Austria): Bagging & palletising. Bagging and palletising systems for free-flowing bulk goods, made in Gleisdorf. More than 2,000 machines installed in over 85 countries, for bags from 5 to 50 kg and big bags. Lines: Open-mouth bagging, Form-fill-seal bagging, Big-bag filling, Palletising, Weighing & bag closing. Profile: /partners/statec-binder/.
+- FlexLink (Sweden · Coesia Group): Conveyors & production flow. Automated conveyor systems and robotic palletising cells that link machines into one production flow, with stainless and cleanroom variants for food and pharma. Active in more than 60 countries. Lines: Plastic-chain conveyors, Stainless conveyors, Robotic palletising, Line design. Profile: /partners/flexlink/.
+- Yamato Scale (Japan): Multihead weighers & checkweighers. Multihead weighing pioneers: Yamato introduced the first load-cell multihead weigher in 1979. Combination weighers, checkweighers and complete lines for confectionery, snacks, cereals, frozen food and non-food products. Lines: Multihead weighers, Checkweighers, Integrated weighing systems. Profile: /partners/yamato/.
+- Novexx Solutions (Germany): Labelling systems. Industrial labelling and print-and-apply systems for primary and secondary packaging, from Eching near Munich. Lines: Print-and-apply, Label dispensers, Labelling systems. Profile: /partners/novexx/.
+- Bosch Industrial (Germany): Industrial steam & hot-water boilers. Steam, hot-water and heating boilers for process heat, built in Germany and Austria, with more than 120,000 systems commissioned in over 140 countries. Lines: Steam boilers, Hot-water boilers, Waste-heat recovery, Boiler controls. Profile: /partners/bosch-industrial/.
+- Wilo (Germany): Pumps & water systems. Pumps and pump systems for building services, water management and industry, from Dortmund. Wilo has its own Nigerian subsidiary, Wilo Pumps Nigeria Limited. Lines: Process pumps, Pressure boosting, Water supply. Profile: /partners/wilo/.
+- IRM Group · Karnavati RIMEK (India): Tablet presses & solid dosage. RIMEK rotary tablet presses and solid-dosage machinery from Karnavati, the pharma machinery division of the IRM group in Gujarat.
+- Chamunda Pharma Machinery (India · since 1981): Solid dosage, powder to packaging. Granulation, roll compaction, blending, tablet presses and tooling for solid-dosage plants. 10,000+ machines installed since 1981.
+- Akyürek Technology (Türkiye · since 1973): Seed & grain processing. Post-harvest technology from Mersin: seed cleaning and conditioning, optical colour sorting, hulling, drying, storage and turnkey plants for seed, grain, pulses and oilseeds.
+- Prisma Industriale (Italy): Weighing & inspection. Checkweighers, metal detectors, X-ray inspection and integrated machines for food, pharma and beverage lines. Made in Italy.
+- Carugil (Spain · since 1971): Lollipop, gum & chewy lines. Turnkey lines for ball lollipops, gums, chewy candies and toffees: cooking, forming, cooling and bunch, twist, flow-pack or stick-pack wrapping.
+- Unipack: Secondary packaging. Case sealers, carton erectors and overwrapping machines built for quick changeovers.
+- Boatopack Packaging Lines (Italy · since 1957): Sachet & stick-pack machines. High-speed vertical four-side-seal sachet, stick-pack and multi-lane machines, standalone or as turnkey lines with secondary packaging.
+- EOL Packworld (India · since 2010): End-of-line automation. Unscramblers, case erectors and packers, sealers, shrink bundlers, tray formers, conveyors and robotic palletisers. 800+ machines deployed.
+- Fablab Engineering (India): Cleanroom EPC & process machinery. EPC and MEP contracting for pharma plants, cleanroom panels and doors, and Pharmixion granulation, blending and coating machinery.
+- TM Engineering: Line integration. Engineering for automated packaging-line integration, controls and spare parts.
+- Separation Techniques (India): Separation & filtration. Centrifuges, filtration and liquid–solid separation for pharmaceutical and chemical processing.
+- M-I Packaging Solutions: Tooling & retrofits. Change parts, tooling and modular retrofits for existing packaging machinery.
+
+## Clients named on the website
+Nestlé, Unilever, Mondelēz International, Fidson Healthcare, Emzor Pharmaceuticals, pladis, Olam, Promasidor, Swiss Pharma Nigeria, Dangote Flour Mills, PZ Wilmar, Shalina Healthcare, Perfetti Van Melle, GB Foods, Vitabiotics, Twinings Ovaltine, Chi Pharmaceuticals, Beloxxi, Afrab-Chem, Me Cure Industries, Juhel Nigeria, Unique Pharmaceuticals, Med-In Pharmaceuticals, Evans Therapeutics, Orange Drugs, Sun Pharma, Drugfield Pharmaceuticals, Mopson Pharmaceutical, Intravenous Infusions, Krishat Pharma, Nigerian-German Chemicals, Mevish Pharma, Mira Pharmaceuticals, Meyer Vitabiotics, Trinacx, Sumal Foods, Yale Foods, Chococam, Patisen, Marsavco, Mamuda Group, Crown Flour Mills, Sona Agro Allied Foods, Sword Sweets, Graceco, Noujaïm Confiseur, Niche Cocoa, NASCON Allied Industries, Royal Salt, Cormart, Kewalram Chanrai Group, Fareast Mercantile, JOF Nigeria, SODEMA, Sodima, Cadyst Invest, Tefos, Biscuiterie Wehbé, Genesis.
+
+## Pages you may link
+/, /solutions/, /services/, /how-we-work/, /partners/, /about/, /team/, /contact/, /inside-the-machine/, /solutions/pharma-liquids/, /solutions/pharma-solids/, /solutions/pharma-packaging/, /solutions/food-processing/, /solutions/food-packaging/, /solutions/end-of-line/, /solutions/utilities/

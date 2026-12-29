@@ -23,6 +23,15 @@ npm run images       # re-encode new JPGs in public/images to WebP
 | Contact form → email | `components/EnquiryForm.tsx` → `public/api/enquiry.php` |
 | HTTPS, redirects from old WordPress URLs, caching | `public/.htaccess` |
 
+## AI assistant
+
+A chat window on every page (`components/Assistant.tsx`) answers basic questions and hands visitors over to the team on WhatsApp.
+
+- **Server:** `public/api/assistant.php` calls the Claude API (model `claude-opus-5-5`, low effort, prompt caching). It runs on the Namecheap host only. On Vercel and in `npm run dev`, PHP doesn't run, so the window uses its built-in answers instead.
+- **Facts:** `public/api/assistant-knowledge.txt` is generated from `lib/site.ts` and `lib/content.ts` by `scripts/assistant-knowledge.mjs` before every build, so the assistant always matches the pages. The rules are in `public/api/assistant-prompt.txt`.
+- **API key:** copy `public/api/config.sample.php` to `amsa-config.php` one level above `public_html` on the server and add the key. Never commit it.
+- **WhatsApp number:** `SITE.whatsapp` in `lib/site.ts`.
+
 ## Docs (kept locally, not in the repository)
 
 - `docs/deploy-namecheap.md`: how to upload to Stellar.
